@@ -1,0 +1,1 @@
+This wiki should serve as a communication platform for the development of schemes in Oscar. 
